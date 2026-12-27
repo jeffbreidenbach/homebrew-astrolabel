@@ -1,25 +1,25 @@
 class Astrolabel < Formula
   desc "Self-locating halftone charts: encode, decode, simulate"
   homepage "https://github.com/jeffbreidenbach/astrolabel"
-  version "1.1.1"
+  version "1.1.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/jeffbreidenbach/astrolabel/releases/download/v1.1.1/astrolabel-aarch64-apple-darwin.tar.xz"
-      sha256 "431754c7117a7070fd4732f738325f82966bb89e01d9894a98a1fc19548e5f89"
+      url "https://github.com/jeffbreidenbach/astrolabel/releases/download/v1.1.2/astrolabel-aarch64-apple-darwin.tar.xz"
+      sha256 "90a51e7a42508725ddd29c52e74ce179e13f85053c30c981271e0cb6ff8cef18"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/jeffbreidenbach/astrolabel/releases/download/v1.1.1/astrolabel-x86_64-apple-darwin.tar.xz"
-      sha256 "dc14ed2b985328dcc3dde8158947eb0780efada97995f033bf2ed5e0179b6ec6"
+      url "https://github.com/jeffbreidenbach/astrolabel/releases/download/v1.1.2/astrolabel-x86_64-apple-darwin.tar.xz"
+      sha256 "3a3091f78ab419316238d19def41186783e0bcfd42e0ef2aa9b82ada261d64b8"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/jeffbreidenbach/astrolabel/releases/download/v1.1.1/astrolabel-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "cd0f90f0c2d0011bac1dc695ba2ade21220d885da1f800e8a255fdd643af2a93"
+      url "https://github.com/jeffbreidenbach/astrolabel/releases/download/v1.1.2/astrolabel-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "fcbde2adb0e5060796ee4121cdab60f2c972de5cd3f2a780bd63fb455bfcbbdf"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/jeffbreidenbach/astrolabel/releases/download/v1.1.1/astrolabel-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b87fcc9431e9b9d6f6f240c2e009d49672f0885f79f3a1853daeb5ed51842300"
+      url "https://github.com/jeffbreidenbach/astrolabel/releases/download/v1.1.2/astrolabel-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "60e0dc6f4de75debecb5423dd18edf9e5fdc853726fb2a418a682166f8602fb8"
     end
   end
   license "Apache-2.0"
