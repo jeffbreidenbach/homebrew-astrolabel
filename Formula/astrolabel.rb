@@ -1,25 +1,25 @@
 class Astrolabel < Formula
-  desc "Self-locating halftone charts: encode, decode, simulate"
+  desc "Self-locating halftone charts: encode, decode, measure"
   homepage "https://github.com/jeffbreidenbach/astrolabel"
-  version "1.1.2"
+  version "1.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/jeffbreidenbach/astrolabel/releases/download/v1.1.2/astrolabel-aarch64-apple-darwin.tar.xz"
-      sha256 "90a51e7a42508725ddd29c52e74ce179e13f85053c30c981271e0cb6ff8cef18"
+      url "https://github.com/jeffbreidenbach/astrolabel/releases/download/v1.2.0/astrolabel-aarch64-apple-darwin.tar.xz"
+      sha256 "275551c05a4b577471f8425160783e9ce039211868db10b23e3e2caae6189e9e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/jeffbreidenbach/astrolabel/releases/download/v1.1.2/astrolabel-x86_64-apple-darwin.tar.xz"
-      sha256 "3a3091f78ab419316238d19def41186783e0bcfd42e0ef2aa9b82ada261d64b8"
+      url "https://github.com/jeffbreidenbach/astrolabel/releases/download/v1.2.0/astrolabel-x86_64-apple-darwin.tar.xz"
+      sha256 "e8bbb6db6df7e70757825cd43ca5c28363e45aff94450c721359d4b529a85373"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/jeffbreidenbach/astrolabel/releases/download/v1.1.2/astrolabel-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "fcbde2adb0e5060796ee4121cdab60f2c972de5cd3f2a780bd63fb455bfcbbdf"
+      url "https://github.com/jeffbreidenbach/astrolabel/releases/download/v1.2.0/astrolabel-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "c269407e66f7428897d81ac4add8b8f5d30dac30b76d352b9bb65b1eb43d70a9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/jeffbreidenbach/astrolabel/releases/download/v1.1.2/astrolabel-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "60e0dc6f4de75debecb5423dd18edf9e5fdc853726fb2a418a682166f8602fb8"
+      url "https://github.com/jeffbreidenbach/astrolabel/releases/download/v1.2.0/astrolabel-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "fe3453befeead04536b2b4b693384d5f65583ed8279cf640d9eab0691aac58b7"
     end
   end
   license "Apache-2.0"
